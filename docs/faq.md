@@ -12,4 +12,4 @@
 **Нужны ли реакции?**  
 Не обязательно; если включаете — держите вероятность небольшой.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/story-views/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/story-views/).

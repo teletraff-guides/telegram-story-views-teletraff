@@ -1,6 +1,6 @@
 # Диагностика: Массовый просмотр историй Telegram
 
-Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://telegain-guides.github.io/troubleshooting/).
+Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://teletraff-guides.github.io/troubleshooting/).
 
 ## Цель пропущена
 
@@ -14,4 +14,4 @@
 
 Переключатель реакций выключен.
 
-Подробный разбор шагов — в [полном руководстве](https://telegain-guides.github.io/modules/story-views/).
+Подробный разбор шагов — в [полном руководстве](https://teletraff-guides.github.io/modules/story-views/).

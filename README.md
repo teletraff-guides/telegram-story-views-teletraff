@@ -1,8 +1,8 @@
-# Массовый просмотр историй Telegram в TeleGain
+# Массовый просмотр историй Telegram в TeleTraff
 
 Аккаунты смотрят истории людей из выбранной базы: разовым проходом по опубликованному либо в режиме наблюдения, подхватывая новые истории по мере появления.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/story-views/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/masslook)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/story-views/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/masslook)**
 
 ---
 
@@ -45,18 +45,18 @@
 
 ## Связанные модули
 
-- [Массовые реакции](https://github.com/telegain-guides/telegram-reactions-telegain)
-- [Парсеры](https://github.com/telegain-guides/telegram-parser-telegain)
-- [Прогрев аккаунтов](https://github.com/telegain-guides/telegram-account-warmup-telegain)
+- [Массовые реакции](https://github.com/teletraff-guides/telegram-reactions-teletraff)
+- [Парсеры](https://github.com/teletraff-guides/telegram-parser-teletraff)
+- [Прогрев аккаунтов](https://github.com/teletraff-guides/telegram-account-warmup-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/story-views/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/story-views/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.
